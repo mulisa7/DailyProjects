@@ -383,5 +383,16 @@
     "date": "2026-11-28",
     "score": 7.1,
     "learned": "Tracking accessible names across nested inline elements with an open-element stack, and keeping html.parser tolerant of malformed markup"
+  },
+  {
+    "name": "subscan",
+    "problem": "Forgotten subscriptions hide in bank statements as small repeated charges whose descriptions change slightly each time, and budgeting apps that find them want a bank login.",
+    "solution": "Rust CLI that reads a transaction CSV offline, groups rows by cleaned merchant name, detects weekly to yearly cadences, flags price changes and lapsed subscriptions, and reports the yearly cost.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/subscan",
+    "language": "Rust",
+    "status": "completed",
+    "date": "2026-11-29",
+    "score": 7.0,
+    "learned": "Writing date arithmetic and a quoted-CSV parser without crates, and tuning a cadence detector so irregular one-off purchases are not mistaken for subscriptions"
   }
 ]
