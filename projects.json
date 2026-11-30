@@ -394,5 +394,16 @@
     "date": "2026-11-29",
     "score": 7.0,
     "learned": "Writing date arithmetic and a quoted-CSV parser without crates, and tuning a cadence detector so irregular one-off purchases are not mistaken for subscriptions"
+  },
+  {
+    "name": "chaptermark",
+    "problem": "YouTube silently hides chapters unless the timestamps start at 0:00, number at least three and are 10 seconds apart, and creators usually start from Audacity labels, subtitle files or rough lists.",
+    "solution": "Node CLI that parses text lists, Audacity labels, SRT and CUE sheets, checks the chapter rules with clear per-chapter errors, can shift or repair the list, and prints paste-ready description lines.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/chaptermark",
+    "language": "JavaScript",
+    "status": "completed",
+    "date": "2026-11-30",
+    "score": 6.5,
+    "learned": "Normalising several marker formats (frame-based CUE times, SRT commas, Audacity seconds) into one model, and keeping rounding consistent between validation and output"
   }
 ]

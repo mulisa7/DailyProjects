@@ -1,0 +1,9 @@
+{
+  "name": "chaptermark",
+  "version": "0.1.0",
+  "description": "Turn marker exports and rough timestamp lists into YouTube chapter lines and check the chapter rules",
+  "type": "module",
+  "bin": { "chaptermark": "bin/chaptermark.js" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
