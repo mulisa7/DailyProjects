@@ -416,5 +416,16 @@
     "date": "2026-12-03",
     "score": 6.5,
     "learned": "Designing CLI exit codes so one tool works for humans and CI, and normalising line endings so Windows checkouts do not report false drift"
+  },
+  {
+    "name": "linkdoctor",
+    "problem": "Symlinks quietly break when a tree is moved, copied or unpacked elsewhere; find -xtype l only catches the ones already broken, not absolute links that are about to break.",
+    "solution": "Go CLI that classifies every symlink in a tree as ok, broken, loop, absolute-inside or escaping, suggests relative targets, and can rewrite absolute-inside links atomically with a dry-run mode.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/linkdoctor",
+    "language": "Go",
+    "status": "completed",
+    "date": "2026-12-03",
+    "score": 6.5,
+    "learned": "Detecting symlink loops through ELOOP instead of walking chains by hand, and that WalkDir does not descend into a root that is itself a symlink"
   }
 ]
