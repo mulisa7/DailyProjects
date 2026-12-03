@@ -41,3 +41,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 035 | [a11yscan](a11yscan) | Offline accessibility checker for static HTML: alt text, labels, headings, link names, lang | Python |
 | 036 | [subscan](subscan) | Finds recurring charges and forgotten subscriptions in a bank CSV, with yearly cost and price changes | Rust |
 | 037 | [chaptermark](chaptermark) | Turns marker files and rough timestamp lists into YouTube chapter lines and checks the chapter rules | JavaScript |
+| 038 | [boilersync](boilersync) | Finds and fixes drift in boilerplate files (CI, editorconfig, lint config) shared across repos | Python |
