@@ -427,5 +427,16 @@
     "date": "2026-12-03",
     "score": 6.5,
     "learned": "Detecting symlink loops through ELOOP instead of walking chains by hand, and that WalkDir does not descend into a root that is itself a symlink"
+  },
+  {
+    "name": "bigblobs",
+    "problem": "Repositories get slow to clone because of big files that were committed and later deleted; the popular Stack Overflow answer is a long rev-list/cat-file/awk pipeline that also cannot say who added the file or whether it is still in HEAD.",
+    "solution": "Python CLI that ranks every blob reachable from any ref by size, marks it as in HEAD or history only, shows the commit that first added it, and supports per-path totals, JSON output and a CI size limit.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/bigblobs",
+    "language": "Python",
+    "status": "completed",
+    "date": "2026-12-03",
+    "score": 7,
+    "learned": "Using git plumbing (rev-list --objects, cat-file --batch-check, log --find-object) instead of parsing porcelain, and writing tests against real throwaway repos, including making them immune to a parent repo above the temp dir"
   }
 ]

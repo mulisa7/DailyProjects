@@ -43,3 +43,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 037 | [chaptermark](chaptermark) | Turns marker files and rough timestamp lists into YouTube chapter lines and checks the chapter rules | JavaScript |
 | 038 | [boilersync](boilersync) | Finds and fixes drift in boilerplate files (CI, editorconfig, lint config) shared across repos | Python |
 | 039 | [linkdoctor](linkdoctor) | Finds broken, looping and move-fragile absolute symlinks in a tree and can rewrite them as relative | Go |
+| 040 | [bigblobs](bigblobs) | Lists the biggest files in a git repo's whole history, deleted ones included, with who added them | Python |
