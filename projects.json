@@ -438,5 +438,16 @@
     "date": "2026-12-03",
     "score": 7,
     "learned": "Using git plumbing (rev-list --objects, cat-file --batch-check, log --find-object) instead of parsing porcelain, and writing tests against real throwaway repos, including making them immune to a parent repo above the temp dir"
+  },
+  {
+    "name": "exitwhy",
+    "problem": "Cryptic process exit codes (137, 127, 255, 0xC0000005) need a web search because the meaning is spread over shell, signal, sysexits and per-tool conventions.",
+    "solution": "Rust CLI that explains one or more exit codes offline, labelling each meaning by source, with optional per-tool tables, hex and out-of-range handling, JSON output and stdin input.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/exitwhy",
+    "language": "Rust",
+    "status": "completed",
+    "date": "2026-12-04",
+    "score": 6.8,
+    "learned": "How shells map signals to 128+n, how exit statuses truncate to 8 bits, and testing a Rust binary end to end with CARGO_BIN_EXE and piped stdin"
   }
 ]

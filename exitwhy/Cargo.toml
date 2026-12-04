@@ -1,0 +1,7 @@
+[package]
+name = "exitwhy"
+version = "0.1.0"
+edition = "2021"
+description = "Explain process exit codes: signals, shell conventions, sysexits and common tools"
+
+[dependencies]
