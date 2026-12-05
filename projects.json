@@ -449,5 +449,16 @@
     "date": "2026-12-04",
     "score": 6.8,
     "learned": "How shells map signals to 128+n, how exit statuses truncate to 8 bits, and testing a Rust binary end to end with CARGO_BIN_EXE and piped stdin"
+  },
+  {
+    "name": "cmdmemo",
+    "problem": "Slow or rate-limited commands (gh api, kubectl get, aws list) get called repeatedly by scripts and prompts, and people hand-write temp-file-and-timestamp wrappers to avoid it.",
+    "solution": "Node CLI that runs a command once and replays its stdout, stderr and exit code until a TTL expires, keyed on arguments, cwd, chosen env vars and watched files.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/cmdmemo",
+    "language": "JavaScript",
+    "status": "completed",
+    "date": "2026-12-05",
+    "score": 6.3,
+    "learned": "Designing a cache key that does not replay the wrong context, atomic cache writes with rename, and testing a CLI end to end with a command whose output changes on every run"
   }
 ]

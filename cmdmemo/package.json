@@ -1,0 +1,9 @@
+{
+  "name": "cmdmemo",
+  "version": "0.1.0",
+  "description": "Cache the output of a slow command for a while and replay it",
+  "type": "module",
+  "bin": { "cmdmemo": "bin/cmdmemo.js" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}

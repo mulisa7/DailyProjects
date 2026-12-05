@@ -45,3 +45,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 039 | [linkdoctor](linkdoctor) | Finds broken, looping and move-fragile absolute symlinks in a tree and can rewrite them as relative | Go |
 | 040 | [bigblobs](bigblobs) | Lists the biggest files in a git repo's whole history, deleted ones included, with who added them | Python |
 | 041 | [exitwhy](exitwhy) | Explains exit codes like 137, 127 or 255: signals, shell rules, sysexits and common tools, offline | Rust |
+| 042 | [cmdmemo](cmdmemo) | Runs a slow command once and replays its output, exit code included, until a time limit passes | JavaScript |
