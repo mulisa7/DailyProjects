@@ -460,5 +460,16 @@
     "date": "2026-12-05",
     "score": 6.3,
     "learned": "Designing a cache key that does not replay the wrong context, atomic cache writes with rename, and testing a CLI end to end with a command whose output changes on every run"
+  },
+  {
+    "name": "freeslots",
+    "problem": "Finding a meeting time across people on different calendar apps means comparing calendars by eye, and recurring events, time zones and all-day events make that error-prone.",
+    "solution": "Go CLI that reads several .ics exports, expands recurring events, merges busy time and prints common free slots within working hours, as text or JSON.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/freeslots",
+    "language": "Go",
+    "status": "completed",
+    "date": "2026-12-06",
+    "score": 7.3,
+    "learned": "iCalendar unfolding and RRULE expansion, keeping wall-clock times across DST with time.AddDate, interval merging for free-time search"
   }
 ]

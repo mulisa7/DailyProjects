@@ -46,3 +46,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 040 | [bigblobs](bigblobs) | Lists the biggest files in a git repo's whole history, deleted ones included, with who added them | Python |
 | 041 | [exitwhy](exitwhy) | Explains exit codes like 137, 127 or 255: signals, shell rules, sysexits and common tools, offline | Rust |
 | 042 | [cmdmemo](cmdmemo) | Runs a slow command once and replays its output, exit code included, until a time limit passes | JavaScript |
+| 043 | [freeslots](freeslots) | Finds common free time across several .ics calendar exports, with recurring events and time zones | Go |
