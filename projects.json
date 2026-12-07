@@ -471,5 +471,16 @@
     "date": "2026-12-06",
     "score": 7.3,
     "learned": "iCalendar unfolding and RRULE expansion, keeping wall-clock times across DST with time.AddDate, interval merging for free-time search"
+  },
+  {
+    "name": "recipescale",
+    "problem": "Scaling a recipe by hand means awkward multiplication of mixed fractions and guessing what decimals look like on a measuring cup; existing tools are mostly apps and web forms.",
+    "solution": "Python CLI that scales a plain-text ingredient list by factor or servings, parses mixed numbers, unicode fractions and ranges, skips 'to taste' lines, and prints kitchen fractions with optional unit normalising and ml conversion.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/recipescale",
+    "language": "Python",
+    "status": "completed",
+    "date": "2026-12-07",
+    "score": 6.5,
+    "learned": "Exact arithmetic with Fraction, snapping values to measurable fractions with a tolerance, regex parsing of messy quantity formats"
   }
 ]
