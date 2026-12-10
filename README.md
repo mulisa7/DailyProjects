@@ -48,3 +48,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 042 | [cmdmemo](cmdmemo) | Runs a slow command once and replays its output, exit code included, until a time limit passes | JavaScript |
 | 043 | [freeslots](freeslots) | Finds common free time across several .ics calendar exports, with recurring events and time zones | Go |
 | 044 | [recipescale](recipescale) | Scales recipe ingredient lists by factor or servings and prints measurable fractions, with optional ml conversion | Python |
+| 045 | [hoursum](hoursum) | Adds up time ranges in a plain text time log, per project and per day, with rounding, filters and CSV | Rust |

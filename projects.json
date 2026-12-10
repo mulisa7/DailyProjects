@@ -482,5 +482,16 @@
     "date": "2026-12-07",
     "score": 6.5,
     "learned": "Exact arithmetic with Fraction, snapping values to measurable fractions with a tolerance, regex parsing of messy quantity formats"
+  },
+  {
+    "name": "hoursum",
+    "problem": "People log hours in a plain text file but adding up ranges like 9:00-12:30 by hand or in a spreadsheet is slow and error-prone, and one-off scripts break on am/pm and overnight shifts.",
+    "solution": "Rust CLI that parses a plain text time log, reports bad lines by number, and totals hours per project and per day with date filters, rounding, rate and CSV output.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/hoursum",
+    "language": "Rust",
+    "status": "completed",
+    "date": "2026-12-10",
+    "score": 7.0,
+    "learned": "Hand-written tokenizing of a loose line format, am/pm and midnight edge cases, collecting errors instead of aborting, testing a binary with CARGO_BIN_EXE"
   }
 ]

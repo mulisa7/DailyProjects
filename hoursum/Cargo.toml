@@ -1,0 +1,8 @@
+[package]
+name = "hoursum"
+version = "0.1.0"
+edition = "2021"
+description = "Sum hours per project and per day from a plain text time log"
+license = "MIT"
+
+[dependencies]
