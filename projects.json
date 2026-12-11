@@ -493,5 +493,16 @@
     "date": "2026-12-10",
     "score": 7.0,
     "learned": "Hand-written tokenizing of a loose line format, am/pm and midnight edge cases, collecting errors instead of aborting, testing a binary with CARGO_BIN_EXE"
+  },
+  {
+    "name": "bookmerge",
+    "problem": "Bookmark exports from several browsers overlap, and the same page appears under slightly different URLs, so importing them all stacks duplicates.",
+    "solution": "Node CLI that merges Netscape-format bookmark exports, dedupes on a normalised URL (www, scheme, trailing slash, tracking params) and writes one importable file.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/bookmerge",
+    "language": "JavaScript",
+    "status": "completed",
+    "date": "2026-12-11",
+    "score": 7.0,
+    "learned": "Netscape bookmark format quirks (unclosed DT/p tags), URL normalisation rules, node:test with injected IO for CLI testing"
   }
 ]

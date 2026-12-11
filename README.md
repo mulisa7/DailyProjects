@@ -49,3 +49,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 043 | [freeslots](freeslots) | Finds common free time across several .ics calendar exports, with recurring events and time zones | Go |
 | 044 | [recipescale](recipescale) | Scales recipe ingredient lists by factor or servings and prints measurable fractions, with optional ml conversion | Python |
 | 045 | [hoursum](hoursum) | Adds up time ranges in a plain text time log, per project and per day, with rounding, filters and CSV | Rust |
+| 046 | [bookmerge](bookmerge) | Merges bookmark exports from several browsers and removes duplicate URLs, ignoring www, http/https and tracking parameters | JavaScript |
