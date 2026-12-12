@@ -504,5 +504,16 @@
     "date": "2026-12-11",
     "score": 7.0,
     "learned": "Netscape bookmark format quirks (unclosed DT/p tags), URL normalisation rules, node:test with injected IO for CLI testing"
+  },
+  {
+    "name": "keyaudit",
+    "problem": "authorized_keys files accumulate duplicate, weak and unrestricted keys over the years and the long base64 blobs make them hard to review by eye.",
+    "solution": "Go CLI that parses each entry and its options, decodes the key data, and reports malformed lines, DSA or short RSA keys, duplicates and from=\"*\" with fingerprints, JSON output and exit codes.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/keyaudit",
+    "language": "Go",
+    "status": "completed",
+    "date": "2026-12-12",
+    "score": 7.1,
+    "learned": "SSH wire format (length-prefixed strings, mpint bit length for RSA size), parsing an options field with quoted commas and spaces, keeping --min-level display separate from --fail-on exit logic"
   }
 ]
