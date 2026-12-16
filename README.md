@@ -51,3 +51,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 045 | [hoursum](hoursum) | Adds up time ranges in a plain text time log, per project and per day, with rounding, filters and CSV | Rust |
 | 046 | [bookmerge](bookmerge) | Merges bookmark exports from several browsers and removes duplicate URLs, ignoring www, http/https and tracking parameters | JavaScript |
 | 047 | [keyaudit](keyaudit) | Audits SSH authorized_keys offline: weak or DSA keys, duplicates, from="*", unrestricted keys | Go |
+| 048 | [chartsvg](chartsvg) | Turns a CSV into a standalone SVG line or bar chart with round-number axes, no dependencies | Python |

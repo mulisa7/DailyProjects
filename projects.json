@@ -515,5 +515,16 @@
     "date": "2026-12-12",
     "score": 7.1,
     "learned": "SSH wire format (length-prefixed strings, mpint bit length for RSA size), parsing an options field with quoted commas and spaces, keeping --min-level display separate from --fail-on exit logic"
+  },
+  {
+    "name": "chartsvg",
+    "problem": "Turning a small CSV into a chart for a README or report means opening a spreadsheet and exporting a blurry bitmap, or installing a plotting library.",
+    "solution": "Single-file standard-library Python CLI that reads a CSV and writes a standalone, valid SVG line or bar chart with round-number axes.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/chartsvg",
+    "language": "Python",
+    "status": "completed",
+    "date": "2026-12-16",
+    "score": 6.9,
+    "learned": "Nice-number axis tick algorithm, SVG layout by hand, validating generated markup by parsing it back with ElementTree, handling gaps in line series"
   }
 ]
