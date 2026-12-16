@@ -1,0 +1,1 @@
+{ "name": "audiohash", "version": "0.1.0", "bin": { "audiohash": "src/cli.js" }, "scripts": { "test": "node --test test/*.test.js" }, "license": "MIT" }

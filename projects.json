@@ -526,5 +526,16 @@
     "date": "2026-12-16",
     "score": 6.9,
     "learned": "Nice-number axis tick algorithm, SVG layout by hand, validating generated markup by parsing it back with ElementTree, handling gaps in line series"
+  },
+  {
+    "name": "audiohash",
+    "problem": "Retagging a song changes the file's bytes, so checksums and duplicate finders treat identical audio as different files; the usual fix needs ffmpeg.",
+    "solution": "Node.js CLI that locates the audio payload in MP3, FLAC, WAV and M4A files and hashes only that range, with hash, cmp and dupes commands.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/audiohash",
+    "language": "JavaScript",
+    "status": "completed",
+    "date": "2026-12-16",
+    "score": 7.0,
+    "learned": "Binary container layouts (ID3v1/v2, APEv2, FLAC metadata blocks, RIFF chunks, MP4 atoms), reading byte ranges from a file descriptor without loading the whole file, building fixture files in code for tests"
   }
 ]

@@ -52,3 +52,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 046 | [bookmerge](bookmerge) | Merges bookmark exports from several browsers and removes duplicate URLs, ignoring www, http/https and tracking parameters | JavaScript |
 | 047 | [keyaudit](keyaudit) | Audits SSH authorized_keys offline: weak or DSA keys, duplicates, from="*", unrestricted keys | Go |
 | 048 | [chartsvg](chartsvg) | Turns a CSV into a standalone SVG line or bar chart with round-number axes, no dependencies | Python |
+| 049 | [audiohash](audiohash) | Hashes or compares the audio data inside MP3, FLAC, WAV and M4A files, ignoring tags, and finds duplicates | JavaScript |
