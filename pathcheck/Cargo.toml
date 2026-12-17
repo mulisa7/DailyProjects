@@ -1,0 +1,7 @@
+[package]
+name = "pathcheck"
+version = "0.1.0"
+edition = "2021"
+description = "Audit the PATH environment variable: missing, duplicate, relative and writable entries, and shadowed commands"
+
+[dependencies]

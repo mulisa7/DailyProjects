@@ -537,5 +537,16 @@
     "date": "2026-12-16",
     "score": 7.0,
     "learned": "Binary container layouts (ID3v1/v2, APEv2, FLAC metadata blocks, RIFF chunks, MP4 atoms), reading byte ranges from a file descriptor without loading the whole file, building fixture files in code for tests"
+  },
+  {
+    "name": "pathcheck",
+    "problem": "PATH accumulates dead, duplicate and relative entries, and an old copy of a tool in an early directory silently hides the newer one; which -a only answers one command at a time.",
+    "solution": "Rust CLI that audits every PATH entry, lists shadowed commands, and shows all matches for a command in lookup order.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/pathcheck",
+    "language": "Rust",
+    "status": "completed",
+    "date": "2026-12-17",
+    "score": 7.0,
+    "learned": "Duplicate detection needs canonical paths (symlinked /bin vs /usr/bin), sticky-bit semantics for world-writable directories, and deduplicating matches by resolved file"
   }
 ]
