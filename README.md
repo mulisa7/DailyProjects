@@ -54,3 +54,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 048 | [chartsvg](chartsvg) | Turns a CSV into a standalone SVG line or bar chart with round-number axes, no dependencies | Python |
 | 049 | [audiohash](audiohash) | Hashes or compares the audio data inside MP3, FLAC, WAV and M4A files, ignoring tags, and finds duplicates | JavaScript |
 | 050 | [pathcheck](pathcheck) | Audits PATH: missing, duplicate, relative and world-writable entries, and commands hidden by an earlier directory | Rust |
+| 051 | [sheetdiff](sheetdiff) | Compares two CSV or XLSX files by key column and lists added, removed and changed rows and cells | Python |

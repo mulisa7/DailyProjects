@@ -548,5 +548,16 @@
     "date": "2026-12-17",
     "score": 7.0,
     "learned": "Duplicate detection needs canonical paths (symlinked /bin vs /usr/bin), sticky-bit semantics for world-writable directories, and deduplicating matches by resolved file"
+  },
+  {
+    "name": "sheetdiff",
+    "problem": "Comparing two versions of a spreadsheet by eye does not scale, a text diff flags every re-sorted row, and Excel's compare feature needs a particular Microsoft 365 edition.",
+    "solution": "Python CLI that matches rows of two CSV, TSV or XLSX files by key column and lists added, removed and changed rows and cells, with a standard-library XLSX reader.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/sheetdiff",
+    "language": "Python",
+    "status": "completed",
+    "date": "2026-12-17",
+    "score": 7.3,
+    "learned": "Reading XLSX with only zipfile and ElementTree (shared strings, sparse cells, sheet relationships), and normalising values so numeric text like 5 and 5.0 compare equal"
   }
 ]
