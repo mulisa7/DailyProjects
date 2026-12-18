@@ -570,5 +570,16 @@
     "date": "2026-12-18",
     "score": 7.0,
     "learned": "Parsing loosely structured shell syntax with regexes and quote handling, splitting a Go module into a library and a cmd package, and injecting the PATH lookup to test shadow detection"
+  },
+  {
+    "name": "longnames",
+    "problem": "Folders copied to Windows, zipped or synced fail because of paths over 260 characters, reserved names like aux.txt, illegal characters, trailing dots and case-only name clashes, and the errors only show up after the move.",
+    "solution": "Node CLI that scans a folder before the move and lists every entry that will break, optionally counting the length of the destination folder toward the path limit.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/longnames",
+    "language": "JavaScript",
+    "status": "completed",
+    "date": "2026-12-18",
+    "score": 7.0,
+    "learned": "The exact Windows path limit counts the terminating NUL, byte versus character limits on names differ per file system, and node --test needs no directory argument on Node 22"
   }
 ]

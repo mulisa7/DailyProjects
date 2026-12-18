@@ -56,3 +56,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 050 | [pathcheck](pathcheck) | Audits PATH: missing, duplicate, relative and world-writable entries, and commands hidden by an earlier directory | Rust |
 | 051 | [sheetdiff](sheetdiff) | Compares two CSV or XLSX files by key column and lists added, removed and changed rows and cells | Python |
 | 052 | [aliasbook](aliasbook) | Lists, searches and checks shell aliases and functions across bash, zsh and fish config files, flagging duplicates, shadowed programs and dead targets | Go |
+| 053 | [longnames](longnames) | Scans a folder for names and paths that break on Windows, zips or sync: long paths, reserved names, bad characters, trailing dots, case clashes | JavaScript |
