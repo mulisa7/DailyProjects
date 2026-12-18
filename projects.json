@@ -559,5 +559,16 @@
     "date": "2026-12-17",
     "score": 7.3,
     "learned": "Reading XLSX with only zipfile and ElementTree (shared strings, sparse cells, sheet relationships), and normalising values so numeric text like 5 and 5.0 compare equal"
+  },
+  {
+    "name": "aliasbook",
+    "problem": "Shell aliases and functions pile up across rc files, get defined twice, hide real programs, and cannot be searched when you forget what you named them.",
+    "solution": "Go CLI that parses bash, zsh and fish config files and lists, searches and checks aliases and functions, reporting duplicates, conflicts, shadowed programs and aliases that point at missing commands.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/aliasbook",
+    "language": "Go",
+    "status": "completed",
+    "date": "2026-12-18",
+    "score": 7.0,
+    "learned": "Parsing loosely structured shell syntax with regexes and quote handling, splitting a Go module into a library and a cmd package, and injecting the PATH lookup to test shadow detection"
   }
 ]
