@@ -1,0 +1,7 @@
+[package]
+name = "portwho"
+version = "0.1.0"
+edition = "2021"
+description = "Show which process is listening on which port, and which project folder it runs from (Linux)"
+
+[dependencies]

@@ -581,5 +581,16 @@
     "date": "2026-12-18",
     "score": 7.0,
     "learned": "The exact Windows path limit counts the terminating NUL, byte versus character limits on names differ per file system, and node --test needs no directory argument on Node 22"
+  },
+  {
+    "name": "portwho",
+    "problem": "Finding which process (and which project) holds a port after 'address already in use' means remembering lsof/ss flags and still only gives a process name.",
+    "solution": "Rust CLI that reads /proc, lists listening TCP and bound UDP sockets with PID, process name and working directory, filterable by port, with JSON output and script-friendly exit codes.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/portwho",
+    "language": "Rust",
+    "status": "completed",
+    "date": "2026-12-19",
+    "score": 7.1,
+    "learned": "The /proc/net tables store addresses as little-endian hex words, sockets are joined to processes through fd symlinks to socket:[inode], and a fake /proc tree makes this testable"
   }
 ]
