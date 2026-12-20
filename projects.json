@@ -592,5 +592,16 @@
     "date": "2026-12-19",
     "score": 7.1,
     "learned": "The /proc/net tables store addresses as little-endian hex words, sockets are joined to processes through fd symlinks to socket:[inode], and a fake /proc tree makes this testable"
+  },
+  {
+    "name": "lockscan",
+    "problem": "npm runs install scripts from every package in the tree and lockfiles can silently point at git or random URLs, but nobody reads a lockfile of thousands of lines.",
+    "solution": "Offline Python CLI that reads package-lock.json and lists install-script packages, git/http/foreign-host sources and missing integrity hashes, with an allow list and a CI exit code.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/lockscan",
+    "language": "Python",
+    "status": "completed",
+    "date": "2026-12-20",
+    "score": 7.0,
+    "learned": "npm lockfile v1 vs v2/3 layouts, how node_modules paths map to package names and aliases, and why an allow list should only cover install scripts"
   }
 ]
