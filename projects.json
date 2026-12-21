@@ -603,5 +603,16 @@
     "date": "2026-12-20",
     "score": 7.0,
     "learned": "npm lockfile v1 vs v2/3 layouts, how node_modules paths map to package names and aliases, and why an allow list should only cover install scripts"
+  },
+  {
+    "name": "leitner",
+    "problem": "Flashcard apps lock cards into their own database; there is no small tool that drills a plain text deck and spaces reviews so known cards stop coming back every day.",
+    "solution": "Node CLI that reads question :: answer lines, quizzes due cards and schedules them with five Leitner boxes, storing progress in a JSON file beside the deck.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/leitner",
+    "language": "JavaScript",
+    "status": "completed",
+    "date": "2026-12-21",
+    "score": 7,
+    "learned": "Injecting I/O into a CLI makes interactive loops testable with scripted answers; hashing the question gives stable card identity across answer edits."
   }
 ]

@@ -1,0 +1,8 @@
+{
+  "name": "leitner",
+  "version": "0.1.0",
+  "description": "Terminal flashcards with Leitner box scheduling, using plain text decks",
+  "bin": { "leitner": "cli.js" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}

@@ -59,3 +59,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 053 | [longnames](longnames) | Scans a folder for names and paths that break on Windows, zips or sync: long paths, reserved names, bad characters, trailing dots, case clashes | JavaScript |
 | 054 | [portwho](portwho) | Shows which process and project folder is listening on which port, from /proc | Rust |
 | 055 | [lockscan](lockscan) | Audits package-lock.json offline for install scripts, git and plain-http sources and missing integrity hashes | Python |
+| 056 | [leitner](leitner) | Terminal flashcards from a plain text deck with Leitner box scheduling and saved progress | JavaScript |
