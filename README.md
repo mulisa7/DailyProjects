@@ -60,3 +60,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 054 | [portwho](portwho) | Shows which process and project folder is listening on which port, from /proc | Rust |
 | 055 | [lockscan](lockscan) | Audits package-lock.json offline for install scripts, git and plain-http sources and missing integrity hashes | Python |
 | 056 | [leitner](leitner) | Terminal flashcards from a plain text deck with Leitner box scheduling and saved progress | JavaScript |
+| 057 | [hostslint](hostslint) | Checks hosts files for bad IPs, invalid names, duplicates, conflicting mappings and missing localhost | Go |
