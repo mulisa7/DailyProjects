@@ -625,5 +625,16 @@
     "date": "2026-12-22",
     "score": 7,
     "learned": "net/netip makes IPv4/IPv6 and zone parsing simple; conflicts should only be compared within one address family, and block-list files need a special case so repeated 0.0.0.0 lines are not noise."
+  },
+  {
+    "name": "sshcfglint",
+    "problem": "OpenSSH takes the first value for each option, so a Host * block near the top silently overrides settings in later specific blocks; typos, empty Includes and ProxyJump loops also fail quietly.",
+    "solution": "Read-only Python CLI that flattens Include files, applies first-match rules and reports shadowed options, duplicates, unknown keywords, bad identity files and proxy loops with exit codes.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/sshcfglint",
+    "language": "Python",
+    "status": "completed",
+    "date": "2026-12-23",
+    "score": 7.1,
+    "learned": "ssh config precedence is first-value-wins and Include is textual, so flattening before analysing is the right model; cumulative options like IdentityFile must be exempt from duplicate checks."
   }
 ]
