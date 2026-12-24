@@ -636,5 +636,16 @@
     "date": "2026-12-23",
     "score": 7.1,
     "learned": "ssh config precedence is first-value-wins and Include is textual, so flattening before analysing is the right model; cumulative options like IdentityFile must be exempt from duplicate checks."
+  },
+  {
+    "name": "unseen",
+    "problem": "Bidirectional overrides, zero-width characters, tag characters and variation selectors can hide or reorder code in a way reviewers cannot see (CVE-2021-42574 and later campaigns), and ad hoc CI scanners tend to flag emoji or echo the hidden characters back.",
+    "solution": "Dependency-free Rust CLI that walks files, flags invisible and direction-changing code points with file, line, column and severity, prints context with visible <U+XXXX> markers, and exits non-zero for CI.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/unseen",
+    "language": "Rust",
+    "status": "completed",
+    "date": "2026-12-24",
+    "score": 7.4,
+    "learned": "Detection is easy; the hard part is exemptions (emoji ZWJ, keycap variation selectors, leading BOM, Persian ZWNJ) and never printing the dangerous character back to the terminal."
   }
 ]

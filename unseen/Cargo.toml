@@ -1,0 +1,7 @@
+[package]
+name = "unseen"
+version = "0.1.0"
+edition = "2021"
+description = "Find invisible and bidirectional Unicode characters hidden in source files"
+
+[dependencies]

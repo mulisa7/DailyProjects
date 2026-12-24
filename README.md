@@ -62,3 +62,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 056 | [leitner](leitner) | Terminal flashcards from a plain text deck with Leitner box scheduling and saved progress | JavaScript |
 | 057 | [hostslint](hostslint) | Checks hosts files for bad IPs, invalid names, duplicates, conflicting mappings and missing localhost | Go |
 | 058 | [sshcfglint](sshcfglint) | Lints OpenSSH client configs offline: options shadowed by an earlier Host *, duplicates, unknown keywords, bad identity files, ProxyJump loops | Python |
+| 059 | [unseen](unseen) | Finds bidi overrides, zero-width characters, tag characters and other invisible Unicode hidden in source files | Rust |
