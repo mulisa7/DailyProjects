@@ -647,5 +647,16 @@
     "date": "2026-12-24",
     "score": 7.4,
     "learned": "Detection is easy; the hard part is exemptions (emoji ZWJ, keycap variation selectors, leading BOM, Persian ZWNJ) and never printing the dangerous character back to the terminal."
+  },
+  {
+    "name": "csvcheck",
+    "problem": "A CSV with one extra comma, an unescaped quote, a duplicate header or a Latin-1 byte breaks importers with unhelpful errors, and quoted line breaks make line-based tools point at the wrong row.",
+    "solution": "Dependency-free Node CLI that parses the file as RFC 4180-style records and reports ragged rows, quote errors, header problems, bad encoding and mixed line endings with physical line numbers and exit codes for scripts.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/csvcheck",
+    "language": "JavaScript",
+    "status": "completed",
+    "date": "2026-12-25",
+    "score": 7.3,
+    "learned": "Tracking physical line numbers through quoted newlines, why one unclosed quote makes later errors ambiguous, and finding the first bad UTF-8 byte's line with fatal TextDecoder."
   }
 ]

@@ -63,3 +63,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 057 | [hostslint](hostslint) | Checks hosts files for bad IPs, invalid names, duplicates, conflicting mappings and missing localhost | Go |
 | 058 | [sshcfglint](sshcfglint) | Lints OpenSSH client configs offline: options shadowed by an earlier Host *, duplicates, unknown keywords, bad identity files, ProxyJump loops | Python |
 | 059 | [unseen](unseen) | Finds bidi overrides, zero-width characters, tag characters and other invisible Unicode hidden in source files | Rust |
+| 060 | [csvcheck](csvcheck) | Checks CSV files for ragged rows, broken quotes, duplicate headers, bad encoding and mixed line endings, with line numbers | JavaScript |

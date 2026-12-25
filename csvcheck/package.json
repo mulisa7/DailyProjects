@@ -1,0 +1,8 @@
+{
+  "name": "csvcheck",
+  "version": "0.1.0",
+  "description": "Structural checker for CSV files: ragged rows, broken quotes, bad encoding, duplicate headers",
+  "bin": { "csvcheck": "cli.js" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
