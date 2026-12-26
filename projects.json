@@ -658,5 +658,16 @@
     "date": "2026-12-25",
     "score": 7.3,
     "learned": "Tracking physical line numbers through quoted newlines, why one unclosed quote makes later errors ambiguous, and finding the first bad UTF-8 byte's line with fatal TextDecoder."
+  },
+  {
+    "name": "revplan",
+    "problem": "Spreading several exams' topics over the days left, with limited hours and days off, is a spreadsheet chore that has to be redone whenever a date moves.",
+    "solution": "Go CLI that reads exams and topic times from a text file and builds a day by day plan, earliest exam first, with spaced reviews in spare time and a clear report of anything that does not fit.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/revplan",
+    "language": "Go",
+    "status": "completed",
+    "date": "2026-12-26",
+    "score": 7.1,
+    "learned": "Earliest-deadline-first scheduling with a separate low-priority pass for reviews, and why a bare number needs a different unit per setting; collecting all parse errors with line numbers instead of stopping at the first"
   }
 ]

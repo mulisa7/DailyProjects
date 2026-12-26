@@ -64,3 +64,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 058 | [sshcfglint](sshcfglint) | Lints OpenSSH client configs offline: options shadowed by an earlier Host *, duplicates, unknown keywords, bad identity files, ProxyJump loops | Python |
 | 059 | [unseen](unseen) | Finds bidi overrides, zero-width characters, tag characters and other invisible Unicode hidden in source files | Rust |
 | 060 | [csvcheck](csvcheck) | Checks CSV files for ragged rows, broken quotes, duplicate headers, bad encoding and mixed line endings, with line numbers | JavaScript |
+| 061 | [revplan](revplan) | Builds a day by day revision plan from exams and topic times, with days off and spaced reviews, as text, Markdown or .ics | Go |
