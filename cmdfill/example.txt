@@ -1,0 +1,5 @@
+# sample templates; try: python3 cmdfill.py -f example.txt list
+greet  = echo hello {who=world}
+backup = tar czf {out} {src}
+sync   = rsync -av {flags=-n!raw} {src} {user=me}@{host}:{dest}
+awk1   = awk '{{print $1}}' {file}

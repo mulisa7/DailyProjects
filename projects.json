@@ -669,5 +669,16 @@
     "date": "2026-12-26",
     "score": 7.1,
     "learned": "Earliest-deadline-first scheduling with a separate low-priority pass for reviews, and why a bare number needs a different unit per setting; collecting all parse errors with line numbers instead of stopping at the first"
+  },
+  {
+    "name": "cmdfill",
+    "problem": "Long shell commands where only a few values change get kept in history or notes and hand-edited, and values with spaces or semicolons break or endanger the line.",
+    "solution": "Python CLI that stores named command templates with defaults and fills them from name=value arguments, shell-quoting every value, with dry run and run modes.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/cmdfill",
+    "language": "Python",
+    "status": "completed",
+    "date": "2026-12-27",
+    "score": 6.9,
+    "learned": "Substituting in a single regex pass so inserted values are never re-scanned (a first sentinel-based approach corrupted values), and that shlex.quote makes injection tests easy to write"
   }
 ]
