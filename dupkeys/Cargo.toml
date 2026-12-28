@@ -1,0 +1,7 @@
+[package]
+name = "dupkeys"
+version = "0.1.0"
+edition = "2021"
+description = "Find duplicate keys in JSON files, which most parsers silently overwrite"
+
+[dependencies]

@@ -680,5 +680,16 @@
     "date": "2026-12-27",
     "score": 6.9,
     "learned": "Substituting in a single regex pass so inserted values are never re-scanned (a first sentinel-based approach corrupted values), and that shlex.quote makes injection tests easy to write"
+  },
+  {
+    "name": "dupkeys",
+    "problem": "JSON parsers such as JSON.parse and jq silently keep the last value of a repeated key, so copy-paste or merge mistakes in config files override earlier settings with no warning; users report this as a bug in YAML/JSON configs.",
+    "solution": "Rust CLI with a strict hand-written JSON scanner that reports duplicate keys (and case-only duplicates on request) with line, column, object path and first occurrence, plus syntax errors, with NDJSON support.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/dupkeys",
+    "language": "Rust",
+    "status": "completed",
+    "date": "2026-12-28",
+    "score": 7.0,
+    "learned": "Comparing decoded keys needs full escape and surrogate-pair handling; counting columns in characters rather than bytes; a depth limit is needed to survive hostile nesting in a recursive parser"
   }
 ]
