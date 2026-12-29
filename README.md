@@ -67,3 +67,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 061 | [revplan](revplan) | Builds a day by day revision plan from exams and topic times, with days off and spaced reviews, as text, Markdown or .ics | Go |
 | 062 | [cmdfill](cmdfill) | Named shell command templates with defaults, filled from name=value arguments with every value safely quoted | Python |
 | 063 | [dupkeys](dupkeys) | Finds duplicate keys in JSON and NDJSON files that parsers silently overwrite, with line, column and path | Rust |
+| 064 | [jwtlook](jwtlook) | Decodes JWTs offline and flags alg none, expiry, missing claims, key-injection headers and millisecond timestamps | JavaScript |

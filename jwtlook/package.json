@@ -1,0 +1,8 @@
+{
+  "name": "jwtlook",
+  "version": "0.1.0",
+  "description": "Offline JWT inspector that flags common token problems",
+  "bin": { "jwtlook": "cli.js" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}

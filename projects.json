@@ -691,5 +691,16 @@
     "date": "2026-12-28",
     "score": 7.0,
     "learned": "Comparing decoded keys needs full escape and surrogate-pair handling; counting columns in characters rather than bytes; a depth limit is needed to survive hostile nesting in a recursive parser"
+  },
+  {
+    "name": "jwtlook",
+    "problem": "Debugging a 401 usually means pasting a live token into a website to read it, and decoding alone does not say whether it is expired, unsigned or missing claims.",
+    "solution": "Dependency-free Node CLI that decodes JWTs offline, shows times relative to now and flags alg none, expiry, missing claims, key-injection headers and millisecond timestamps.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/jwtlook",
+    "language": "JavaScript",
+    "status": "completed",
+    "date": "2026-12-29",
+    "score": 7.3,
+    "learned": "base64url edge cases (length mod 4, strict UTF-8 decoding), and a test caught my timestamp validity bound hiding the milliseconds finding"
   }
 ]
