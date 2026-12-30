@@ -702,5 +702,16 @@
     "date": "2026-12-29",
     "score": 7.3,
     "learned": "base64url edge cases (length mod 4, strict UTF-8 decoding), and a test caught my timestamp validity bound hiding the milliseconds finding"
+  },
+  {
+    "name": "vercheck",
+    "problem": "Release versions are declared in several files (package.json, Cargo.toml, pyproject.toml, VERSION, Chart.yaml, __version__) and one is easily forgotten when bumping.",
+    "solution": "Go CLI that reads each file, lists the versions, flags the odd one out, and can compare everything against a git tag in CI.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/vercheck",
+    "language": "Go",
+    "status": "completed",
+    "date": "2026-12-30",
+    "score": 7.3,
+    "learned": "Line-based TOML section scanning without a parser, which version fields to ignore (dependency tables, appVersion, lockfile packages), exit-code design for CI"
   }
 ]
