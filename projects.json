@@ -713,5 +713,16 @@
     "date": "2026-12-30",
     "score": 7.3,
     "learned": "Line-based TOML section scanning without a parser, which version fields to ignore (dependency tables, appVersion, lockfile packages), exit-code design for CI"
+  },
+  {
+    "name": "csvstack",
+    "problem": "CSV exports from different months or systems have columns in different orders or with extra columns, so pasting or concatenating them misaligns data.",
+    "solution": "Python CLI that stacks CSV files by matching column names, filling gaps with empty cells, with delimiter and encoding detection and optional source-file column.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/csvstack",
+    "language": "Python",
+    "status": "completed",
+    "date": "2026-12-31",
+    "score": 7.0,
+    "learned": "Aligning records by normalised header keys, delimiter and encoding fallbacks, and designing exit codes that distinguish warnings from failures"
   }
 ]

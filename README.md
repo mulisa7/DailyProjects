@@ -69,3 +69,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 063 | [dupkeys](dupkeys) | Finds duplicate keys in JSON and NDJSON files that parsers silently overwrite, with line, column and path | Rust |
 | 064 | [jwtlook](jwtlook) | Decodes JWTs offline and flags alg none, expiry, missing claims, key-injection headers and millisecond timestamps | JavaScript |
 | 065 | [vercheck](vercheck) | Checks that the version in package.json, Cargo.toml, pyproject.toml, VERSION, Chart.yaml and `__version__` all agree, optionally against a git tag | Go |
+| 066 | [csvstack](csvstack) | Stacks CSV files by column name, filling gaps, with delimiter and encoding detection and an optional source-file column | Python |
