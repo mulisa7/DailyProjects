@@ -1,0 +1,7 @@
+{
+  "name": "freelancerate",
+  "version": "1.0.0",
+  "description": "Work out the hourly rate a freelancer needs to reach a take-home target",
+  "scripts": { "test": "node --test test.js" },
+  "license": "MIT"
+}

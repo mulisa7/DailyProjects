@@ -724,5 +724,16 @@
     "date": "2026-12-31",
     "score": 7.0,
     "learned": "Aligning records by normalised header keys, delimiter and encoding fallbacks, and designing exit codes that distinguish warnings from failures"
+  },
+  {
+    "name": "freelancerate",
+    "problem": "Freelancers set hourly rates by dividing a salary by 2080 hours, ignoring time off, expenses, tax and unbillable time, so the rate comes out too low.",
+    "solution": "Calculator (web page and CLI) that works back from a take-home target through tax, expenses and realistic billable hours to an hourly and day rate, with a billable-share sensitivity table.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/freelancerate",
+    "language": "JavaScript",
+    "status": "completed",
+    "date": "2027-01-01",
+    "score": 6.8,
+    "learned": "Writing one plain module that runs in both Node and the browser, grossing up tax on profit rather than revenue, and collecting all validation errors in one pass"
   }
 ]

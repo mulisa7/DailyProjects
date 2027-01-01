@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>freelancerate</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.4; color: #222; }
+  label { display: block; margin-top: .8rem; font-weight: 600; }
+  input { width: 100%; padding: .4rem; font-size: 1rem; box-sizing: border-box; }
+  #errors { color: #a00000; margin-top: 1rem; }
+  table { border-collapse: collapse; margin-top: .5rem; }
+  td, th { border: 1px solid #999; padding: .3rem .7rem; text-align: right; }
+  th { background: #eee; }
+  .big { font-size: 1.6rem; font-weight: 700; }
+</style>
+</head>
+<body>
+<h1>Freelance rate</h1>
+<p>Enter what you want to take home and how your time really splits. Tax is applied to profit (revenue minus expenses).</p>
+<form id="f" novalidate></form>
+<div id="errors" role="alert"></div>
+<div id="out" aria-live="polite"></div>
+<script src="lib.js"></script>
+<script>
+(function () {
+  var L = globalThis.FreelanceRate;
+  var form = document.getElementById('f');
+  var defaults = { netIncome: '60000', expenses: '4000' };
+  Object.keys(L.FIELDS).forEach(function (k) {
+    var spec = L.FIELDS[k];
+    var label = document.createElement('label');
+    label.textContent = spec.label;
+    var input = document.createElement('input');
+    input.name = k; input.inputMode = 'decimal';
+    input.value = defaults[k] !== undefined ? defaults[k] : (spec.def !== undefined ? String(spec.def) : '');
+    label.appendChild(input);
+    form.appendChild(label);
+  });
+  function cell(tag, text) { var c = document.createElement(tag); c.textContent = text; return c; }
+  function update() {
+    var raw = {};
+    Array.prototype.forEach.call(form.elements, function (el) { raw[el.name] = el.value; });
+    var rep = L.report(raw);
+    var err = document.getElementById('errors'), out = document.getElementById('out');
+    err.textContent = ''; out.textContent = '';
+    if (!rep.ok) { err.textContent = rep.errors.join('. '); return; }
+    var r = rep.result;
+    var p = document.createElement('p'); p.className = 'big';
+    p.textContent = L.money(r.hourly) + ' per hour';
+    out.appendChild(p);
+    var lines = ['Day rate: ' + L.money(r.daily), 'Revenue needed per year: ' + L.money(r.revenue) + ' (' + L.money(r.monthlyRevenue) + ' per month)',
+      'Tax on profit: ' + L.money(r.taxPaid), 'Billable hours per year: ' + Math.round(r.billableHours)];
+    lines.forEach(function (t) { var d = document.createElement('div'); d.textContent = t; out.appendChild(d); });
+    var tbl = document.createElement('table');
+    var h = document.createElement('tr'); h.appendChild(cell('th', 'Billable share')); h.appendChild(cell('th', 'Hourly rate needed')); tbl.appendChild(h);
+    rep.sensitivity.forEach(function (s) {
+      var tr = document.createElement('tr'); tr.appendChild(cell('td', s.billablePct + '%')); tr.appendChild(cell('td', L.money(s.hourly))); tbl.appendChild(tr);
+    });
+    out.appendChild(tbl);
+  }
+  form.addEventListener('input', update);
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  update();
+})();
+</script>
+</body>
+</html>
