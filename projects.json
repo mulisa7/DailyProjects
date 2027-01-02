@@ -735,5 +735,16 @@
     "date": "2027-01-01",
     "score": 6.8,
     "learned": "Writing one plain module that runs in both Node and the browser, grossing up tax on profit rather than revenue, and collecting all validation errors in one pass"
+  },
+  {
+    "name": "archeck",
+    "problem": "Archives from other people can hold entries that write outside the extraction folder, links that point out of it, or no top level folder, and most extractors give no warning before you unpack.",
+    "solution": "Go CLI that lists a zip, tar or tar.gz without extracting and reports path traversal, absolute paths, escaping links, device files, duplicates, case clashes, setuid bits, missing root folder and suspicious size ratios, with exit codes for scripts.",
+    "repository": "https://github.com/mulisa7/DailyProjects/tree/main/archeck",
+    "language": "Go",
+    "status": "completed",
+    "date": "2027-01-02",
+    "score": 7.0,
+    "learned": "How zip and tar represent links and modes differently, resolving a symlink target relative to its own folder, and why declared sizes cannot be trusted for bomb detection"
   }
 ]

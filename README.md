@@ -71,3 +71,4 @@ One small project at a time, each one aimed at a real annoyance. Every project l
 | 065 | [vercheck](vercheck) | Checks that the version in package.json, Cargo.toml, pyproject.toml, VERSION, Chart.yaml and `__version__` all agree, optionally against a git tag | Go |
 | 066 | [csvstack](csvstack) | Stacks CSV files by column name, filling gaps, with delimiter and encoding detection and an optional source-file column | Python |
 | 067 | [freelancerate](freelancerate) | Works out the hourly and day rate a freelancer needs for a take-home target, after tax, expenses, time off and unbillable hours | JavaScript |
+| 068 | [archeck](archeck) | Lists a zip, tar or tar.gz without extracting and flags path traversal, escaping links, duplicates, case clashes and missing root folders | Go |
